@@ -7,25 +7,25 @@ cask "narsil" do
     binary "narsil-desktop"
   end
 
-  version "0.31.0"
+  version "0.32.0"
 
   on_macos do
     on_arm do
-      sha256 "2f690cc89cac17cd87a79d256491d323340e2bf76f0a1cf27c9579bcba746563"
+      sha256 "c9bc2a6f857715a2c9a42b7886ed9a37d006c99426253ebbe20c16391fbee8ed"
       url "https://github.com/AlexsJones/narsil/releases/download/v#{version}/narsil_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "291a09a6c49adb298ace8b907e4fbb3e4241e6fb64d03a8eb2cee3abb007e16e"
+      sha256 "29a891adcc82a0073e0ddb7b7f3ac53eb56f2e604a2151cd95c44a441d8a4957"
       url "https://github.com/AlexsJones/narsil/releases/download/v#{version}/narsil_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "969ad4e4c492d619e2ffcc77bf68856607cc4ef89b1410797135277c362d97ca"
+      sha256 "dd5f3ca56939aacace52d5978e113c786ddc52258f4035b61af8e95b14667861"
       url "https://github.com/AlexsJones/narsil/releases/download/v#{version}/narsil_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "077ea3c3674ed073c39947a12f574bd58fb400d2e9f0a362766ece32d0ef1929"
+      sha256 "4f75a3abc66abc77811c39c1b2c27e5350d2bc23e0e0f18e81bb660760b4d09d"
       url "https://github.com/AlexsJones/narsil/releases/download/v#{version}/narsil_#{version}_linux_amd64.tar.gz"
     end
   end
